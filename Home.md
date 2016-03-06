@@ -7,3 +7,9 @@ Actualmente, la IDE soporta las siguientes caracteristicas:
 * Edición multiple.
 * Ejecución dentro de la IDE
 
+## Iniciando la IDE
+
+Se asume que estas en el directorio principal del proyecto, entonces solo ejecuta:
+
+`./tools/run-ide.sh`
+
